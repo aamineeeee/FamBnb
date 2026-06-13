@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FamBnb — Espace Propriétaire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Fam<span>Bnb</span></div>
+      <nav class="nav-spaces">
+        <a href="index.html">🔍 Chercher un logement</a>
+        <a href="proprietaire.html" class="active">🏠 Espace Propriétaire</a>
+        <a href="admin.html">⚙️ Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Espace Propriétaire</h1>
+      <p>Gérez vos annonces et ajoutez de nouveaux logements à louer</p>
+    </div>
+
+    <div class="dashboard">
+
+      <!-- ===================== SIDEBAR ===================== -->
+      <aside class="sidebar">
+        <div class="sidebar-profile">
+          <div class="avatar">YA</div>
+          <div>
+            <strong>Yassine Alaoui</strong>
+            <span>Propriétaire</span>
+          </div>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="#" class="active">🏠 Mes appartements</a>
+          <a href="#annonce">➕ Ajouter un appartement</a>
+          <a href="#">📅 Réservations</a>
+          <a href="#">💬 Messages</a>
+          <a href="#">⚙️ Paramètres</a>
+        </nav>
+      </aside>
+
+      <!-- ===================== MAIN CONTENT ===================== -->
+      <main>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span>Mes appartements</span>
+            <strong>3</strong>
+          </div>
+          <div class="stat-card">
+            <span>Réservations en cours</span>
+            <strong>2</strong>
+          </div>
+          <div class="stat-card">
+            <span>Revenus du mois</span>
+            <strong>8 450 DH</strong>
+            <span class="trend">▲ +12% vs mois dernier</span>
+          </div>
+          <div class="stat-card">
+            <span>Note moyenne</span>
+            <strong>4.8 ★</strong>
+          </div>
+        </div>
+
+        <!-- My listings -->
+        <div class="table-card" style="border:none; margin-bottom:36px;">
+          <div class="table-card-header" style="padding:0 0 16px;">
+            <h3>Mes appartements</h3>
+          </div>
+
+          <div class="my-listing-card">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=200&q=80" alt="Appartement Médina" />
+            <div class="my-listing-info">
+              <h4>Appartement lumineux — Médina</h4>
+              <p>Marrakech, Maroc · 2 chambres · 4 voyageurs</p>
+              <strong>450 DH / nuit</strong>
+            </div>
+            <span class="badge badge-green">Publié</span>
+          </div>
+
+          <div class="my-listing-card">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=200&q=80" alt="Villa avec piscine" />
+            <div class="my-listing-info">
+              <h4>Villa avec piscine privée</h4>
+              <p>Agadir, Maroc · 4 chambres · 8 voyageurs</p>
+              <strong>1200 DH / nuit</strong>
+            </div>
+            <span class="badge badge-green">Publié</span>
+          </div>
+
+          <div class="my-listing-card">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=200&q=80" alt="Riad traditionnel" />
+            <div class="my-listing-info">
+              <h4>Riad traditionnel rénové</h4>
+              <p>Essaouira, Maroc · 3 chambres · 6 voyageurs</p>
+              <strong>700 DH / nuit</strong>
+            </div>
+            <span class="badge badge-orange">En attente de validation</span>
+          </div>
+        </div>
+
+        <!-- Add new apartment form -->
+        <div class="form-card" id="annonce">
+          <h3>Ajouter un nouvel appartement</h3>
+          <p class="form-subtitle">Remplissez les informations ci-dessous pour publier votre logement</p>
+
+          <form>
+            <div class="form-grid">
+              <div class="form-group full">
+                <label>Titre de l'annonce</label>
+                <input type="text" placeholder="Ex: Appartement cosy avec vue sur mer" />
+              </div>
+
+              <div class="form-group">
+                <label>Ville</label>
+                <select>
+                  <option>Marrakech</option>
+                  <option>Casablanca</option>
+                  <option>Rabat</option>
+                  <option>Tanger</option>
+                  <option>Agadir</option>
+                  <option>Essaouira</option>
+                  <option>Fès</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Adresse complète</label>
+                <input type="text" placeholder="Rue, quartier, code postal..." />
+              </div>
+
+              <div class="form-group">
+                <label>Type de logement</label>
+                <select>
+                  <option>Appartement</option>
+                  <option>Villa</option>
+                  <option>Riad</option>
+                  <option>Studio</option>
+                  <option>Maison</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Prix par nuit</label>
+                <div class="input-prefix">
+                  <span>DH</span>
+                  <input type="number" placeholder="500" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Nombre de chambres</label>
+                <input type="number" placeholder="2" />
+              </div>
+
+              <div class="form-group">
+                <label>Capacité (voyageurs)</label>
+                <input type="number" placeholder="4" />
+              </div>
+
+              <div class="form-group full">
+                <label>Description</label>
+                <textarea placeholder="Décrivez votre logement, son ambiance, son quartier..."></textarea>
+              </div>
+
+              <div class="form-group full">
+                <label>Équipements</label>
+                <div class="amenities-grid">
+                  <label class="amenity-check"><input type="checkbox" /> Wifi</label>
+                  <label class="amenity-check"><input type="checkbox" /> Climatisation</label>
+                  <label class="amenity-check"><input type="checkbox" /> Piscine</label>
+                  <label class="amenity-check"><input type="checkbox" /> Parking</label>
+                  <label class="amenity-check"><input type="checkbox" /> Cuisine équipée</label>
+                  <label class="amenity-check"><input type="checkbox" /> Vue sur mer</label>
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <label>Photos du logement</label>
+                <div class="upload-box">
+                  <div class="upload-icon">📷</div>
+                  Cliquez ou glissez vos photos ici
+                </div>
+                <div class="image-preview">
+                  <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=150&q=80" alt="Aperçu" />
+                  <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=150&q=80" alt="Aperçu" />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-outline">Enregistrer en brouillon</button>
+              <button type="submit" class="btn btn-primary">Publier l'annonce</button>
+            </div>
+          </form>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 FamBnb — Tous droits réservés</p>
+      <div class="footer-links">
+        <a href="index.html">Espace voyageur</a>
+        <a href="#">Aide</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FamBnb — Espace Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Fam<span>Bnb</span></div>
+      <nav class="nav-spaces">
+        <a href="index.html">🔍 Chercher un logement</a>
+        <a href="proprietaire.html">🏠 Espace Propriétaire</a>
+        <a href="admin.html" class="active">⚙️ Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Tableau de bord — Administration</h1>
+      <p>Vue d'ensemble de la plateforme : logements, propriétaires et utilisateurs</p>
+    </div>
+
+    <div class="dashboard">
+
+      <!-- ===================== SIDEBAR ===================== -->
+      <aside class="sidebar">
+        <div class="sidebar-profile">
+          <div class="avatar">AD</div>
+          <div>
+            <strong>Admin FamBnb</strong>
+            <span>Administrateur</span>
+          </div>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="#" class="active">📊 Vue d'ensemble</a>
+          <a href="#appartements">🏠 Appartements</a>
+          <a href="#proprietaires">🧑‍💼 Propriétaires</a>
+          <a href="#utilisateurs">👤 Utilisateurs</a>
+          <a href="#">⚙️ Paramètres</a>
+        </nav>
+      </aside>
+
+      <!-- ===================== MAIN CONTENT ===================== -->
+      <main>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span>Appartements publiés</span>
+            <strong>3</strong>
+            <span class="trend">1 en attente de validation</span>
+          </div>
+          <div class="stat-card">
+            <span>Propriétaires inscrits</span>
+            <strong>2</strong>
+          </div>
+          <div class="stat-card">
+            <span>Utilisateurs inscrits</span>
+            <strong>128</strong>
+            <span class="trend">▲ +9 cette semaine</span>
+          </div>
+          <div class="stat-card">
+            <span>Réservations totales</span>
+            <strong>47</strong>
+          </div>
+        </div>
+
+        <!-- Apartments table -->
+        <div class="table-card" id="appartements">
+          <div class="table-card-header">
+            <h3>Appartements</h3>
+            <span class="badge badge-gray">3 logements</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Logement</th>
+                <th>Propriétaire</th>
+                <th>Ville</th>
+                <th>Prix / nuit</th>
+                <th>Statut</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <img class="cell-thumb" src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=100&q=80" alt="" />
+                    <div>
+                      <strong>Appartement lumineux — Médina</strong>
+                      <span>2 chambres · 4 voyageurs</span>
+                    </div>
+                  </div>
+                </td>
+                <td>Yassine Alaoui</td>
+                <td>Marrakech</td>
+                <td>450 DH</td>
+                <td><span class="badge badge-green">Publié</span></td>
+                <td class="row-actions">
+                  <a href="#">Voir</a>
+                  <a href="#" class="danger">Suspendre</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <img class="cell-thumb" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=100&q=80" alt="" />
+                    <div>
+                      <strong>Villa avec piscine privée</strong>
+                      <span>4 chambres · 8 voyageurs</span>
+                    </div>
+                  </div>
+                </td>
+                <td>Yassine Alaoui</td>
+                <td>Agadir</td>
+                <td>1200 DH</td>
+                <td><span class="badge badge-green">Publié</span></td>
+                <td class="row-actions">
+                  <a href="#">Voir</a>
+                  <a href="#" class="danger">Suspendre</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <img class="cell-thumb" src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=100&q=80" alt="" />
+                    <div>
+                      <strong>Riad traditionnel rénové</strong>
+                      <span>3 chambres · 6 voyageurs</span>
+                    </div>
+                  </div>
+                </td>
+                <td>Sara Bennani</td>
+                <td>Essaouira</td>
+                <td>700 DH</td>
+                <td><span class="badge badge-orange">En attente</span></td>
+                <td class="row-actions">
+                  <a href="#">Valider</a>
+                  <a href="#" class="danger">Refuser</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Owners table -->
+        <div class="table-card" id="proprietaires">
+          <div class="table-card-header">
+            <h3>Propriétaires</h3>
+            <span class="badge badge-gray">2 profils</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Propriétaire</th>
+                <th>Email</th>
+                <th>Annonces</th>
+                <th>Date d'inscription</th>
+                <th>Statut</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <div class="avatar" style="width:36px;height:36px;font-size:13px;">YA</div>
+                    <div>
+                      <strong>Yassine Alaoui</strong>
+                    </div>
+                  </div>
+                </td>
+                <td>yassine.alaoui@mail.com</td>
+                <td>2</td>
+                <td>03/01/2026</td>
+                <td><span class="badge badge-green">Actif</span></td>
+                <td class="row-actions">
+                  <a href="#">Voir profil</a>
+                  <a href="#" class="danger">Suspendre</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <div class="avatar" style="width:36px;height:36px;font-size:13px;">SB</div>
+                    <div>
+                      <strong>Sara Bennani</strong>
+                    </div>
+                  </div>
+                </td>
+                <td>sara.bennani@mail.com</td>
+                <td>1</td>
+                <td>22/02/2026</td>
+                <td><span class="badge badge-green">Actif</span></td>
+                <td class="row-actions">
+                  <a href="#">Voir profil</a>
+                  <a href="#" class="danger">Suspendre</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Users table -->
+        <div class="table-card" id="utilisateurs">
+          <div class="table-card-header">
+            <h3>Utilisateurs</h3>
+            <span class="badge badge-gray">128 comptes</span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Utilisateur</th>
+                <th>Email</th>
+                <th>Réservations</th>
+                <th>Date d'inscription</th>
+                <th>Statut</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <div class="avatar" style="width:36px;height:36px;font-size:13px;">KM</div>
+                    <div>
+                      <strong>Karim Moussaoui</strong>
+                    </div>
+                  </div>
+                </td>
+                <td>karim.m@mail.com</td>
+                <td>3</td>
+                <td>14/11/2025</td>
+                <td><span class="badge badge-green">Actif</span></td>
+                <td class="row-actions">
+                  <a href="#">Voir profil</a>
+                  <a href="#" class="danger">Bloquer</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <div class="avatar" style="width:36px;height:36px;font-size:13px;">LZ</div>
+                    <div>
+                      <strong>Lina Zahidi</strong>
+                    </div>
+                  </div>
+                </td>
+                <td>lina.zahidi@mail.com</td>
+                <td>1</td>
+                <td>02/03/2026</td>
+                <td><span class="badge badge-green">Actif</span></td>
+                <td class="row-actions">
+                  <a href="#">Voir profil</a>
+                  <a href="#" class="danger">Bloquer</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="cell-main">
+                    <div class="avatar" style="width:36px;height:36px;font-size:13px;">OT</div>
+                    <div>
+                      <strong>Omar Tazi</strong>
+                    </div>
+                  </div>
+                </td>
+                <td>omar.tazi@mail.com</td>
+                <td>0</td>
+                <td>10/05/2026</td>
+                <td><span class="badge badge-red">Bloqué</span></td>
+                <td class="row-actions">
+                  <a href="#">Voir profil</a>
+                  <a href="#">Réactiver</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 FamBnb — Tous droits réservés</p>
+      <div class="footer-links">
+        <a href="index.html">Espace voyageur</a>
+        <a href="proprietaire.html">Espace propriétaire</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

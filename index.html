@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FamBnb — Trouvez votre prochain logement</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="container">
+      <div class="logo">Fam<span>Bnb</span></div>
+      <nav class="nav-spaces">
+        <a href="index.html" class="active">🔍 Chercher un logement</a>
+        <a href="proprietaire.html">🏠 Espace Propriétaire</a>
+        <a href="admin.html">⚙️ Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== HERO + SEARCH ===================== -->
+  <section class="hero">
+    <div class="container">
+      <h1>Trouvez l'appartement idéal pour votre séjour</h1>
+      <p>Des logements sélectionnés, au cœur des plus belles villes du Maroc</p>
+
+      <form class="search-bar">
+        <div class="search-field">
+          <label>Destination</label>
+          <input type="text" placeholder="Marrakech, Casablanca..." />
+        </div>
+        <div class="search-field">
+          <label>Arrivée</label>
+          <input type="date" />
+        </div>
+        <div class="search-field">
+          <label>Départ</label>
+          <input type="date" />
+        </div>
+        <div class="search-field">
+          <label>Voyageurs</label>
+          <select>
+            <option>1 voyageur</option>
+            <option>2 voyageurs</option>
+            <option>3 voyageurs</option>
+            <option>4+ voyageurs</option>
+          </select>
+        </div>
+        <button type="submit" class="search-btn">🔍 Rechercher</button>
+      </form>
+
+      <!-- Filters under the search bar -->
+      <div class="filters">
+        <span class="filter-chip active">Tous</span>
+        <span class="filter-chip">Budget &lt; 500 DH</span>
+        <span class="filter-chip">Vue mer</span>
+        <span class="filter-chip">Avec piscine</span>
+        <span class="filter-chip">Centre-ville</span>
+        <span class="filter-chip">Wifi</span>
+        <span class="filter-chip">Parking</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LISTINGS ===================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Logements disponibles</h2>
+        <p>8 logements trouvés</p>
+      </div>
+
+      <div class="listings-grid">
+
+        <!-- Card 1 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=600&q=80" alt="Appartement moderne à Marrakech" />
+            <span class="card-badge">Coup de cœur</span>
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Appartement lumineux — Médina</h3>
+              <span class="card-rating">★ 4.9</span>
+            </div>
+            <p class="card-location">Marrakech, Maroc</p>
+            <p class="card-price"><strong>450 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+        <!-- Card 2 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=80" alt="Loft moderne à Casablanca" />
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Loft design avec terrasse</h3>
+              <span class="card-rating">★ 4.7</span>
+            </div>
+            <p class="card-location">Casablanca, Maroc</p>
+            <p class="card-price"><strong>620 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+        <!-- Card 3 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80" alt="Villa avec piscine à Agadir" />
+            <span class="card-badge">Vue mer</span>
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Villa avec piscine privée</h3>
+              <span class="card-rating">★ 4.95</span>
+            </div>
+            <p class="card-location">Agadir, Maroc</p>
+            <p class="card-price"><strong>1200 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+        <!-- Card 4 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=600&q=80" alt="Studio cosy à Rabat" />
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Studio cosy proche centre</h3>
+              <span class="card-rating">★ 4.6</span>
+            </div>
+            <p class="card-location">Rabat, Maroc</p>
+            <p class="card-price"><strong>350 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+        <!-- Card 5 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=600&q=80" alt="Appartement avec vue à Tanger" />
+            <span class="card-badge">Nouveau</span>
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Appartement avec vue panoramique</h3>
+              <span class="card-rating">★ 4.8</span>
+            </div>
+            <p class="card-location">Tanger, Maroc</p>
+            <p class="card-price"><strong>500 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+        <!-- Card 6 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80" alt="Riad traditionnel à Essaouira" />
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Riad traditionnel rénové</h3>
+              <span class="card-rating">★ 4.85</span>
+            </div>
+            <p class="card-location">Essaouira, Maroc</p>
+            <p class="card-price"><strong>700 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+        <!-- Card 7 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=600&q=80" alt="Appartement familial à Fès" />
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Appartement familial spacieux</h3>
+              <span class="card-rating">★ 4.7</span>
+            </div>
+            <p class="card-location">Fès, Maroc</p>
+            <p class="card-price"><strong>480 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+        <!-- Card 8 -->
+        <a class="card" href="#">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=600&q=80" alt="Penthouse moderne à Casablanca" />
+            <span class="card-badge">Promo</span>
+            <span class="card-fav">♡</span>
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Penthouse moderne, balcon</h3>
+              <span class="card-rating">★ 4.9</span>
+            </div>
+            <p class="card-location">Casablanca, Maroc</p>
+            <p class="card-price"><strong>900 DH</strong> / nuit</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 FamBnb — Tous droits réservés</p>
+      <div class="footer-links">
+        <a href="proprietaire.html">Devenir hôte</a>
+        <a href="#">À propos</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
